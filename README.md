@@ -1,19 +1,42 @@
-# OpenClaw Skill: invoiceleaf-cli
+# InvoiceLeaf OpenClaw Skill
 
-OpenClaw skill definition for using the `invoiceleaf` CLI.
+OpenClaw skill for operating InvoiceLeaf through the official `invoiceleaf` CLI.
 
-## Files
+## Description
 
-- `SKILL.md`: OpenClaw skill definition and usage instructions.
+This skill standardizes terminal workflows for InvoiceLeaf by guiding agents to:
 
-## Mirror Sync (from monorepo)
+- verify CLI and auth state
+- run `--json` first commands for reliable machine-readable output
+- inspect profile, spaces, organizations, documents, categories, and tags
+- return concise summaries with relevant IDs for follow-up actions
 
-This folder is mirrored to the public repository:
+## Keywords
 
-- `https://github.com/InvoiceLeaf/openclaw-skill`
+- openclaw
+- invoiceleaf
+- invoiceleaf-cli
+- cli
+- skill
+- automation
+- accounting
+- documents
 
-Use subtree push from the monorepo root:
+## Contents
+
+- `SKILL.md`: Skill definition, metadata, command patterns, and response rules.
+
+## Requirements
+
+- OpenClaw CLI
+- InvoiceLeaf CLI binary: `invoiceleaf`
+
+Install the InvoiceLeaf CLI:
 
 ```bash
-git subtree push --prefix=packages/openclaw-skill git@github.com:InvoiceLeaf/openclaw-skill.git main
+npm install -g @invoiceleaf/cli
 ```
+
+## Repository
+
+- https://github.com/InvoiceLeaf/openclaw-skill
